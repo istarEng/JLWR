@@ -1,6 +1,6 @@
 # JLWR
 
-Core implementation for *Joint Recommendation of Task Leaders and Workers for Power Grid Work Plans* (Qining Wu et al., IEEE Access).
+Core implementation for *Joint Recommendation of Task Leaders and Workers for Power Grid Work Plans*.
 
 Given a power grid work plan, JLWR recommends one task leader and a ranked shortlist of up to five workers (excluding the chosen leader). The pipeline combines historical task similarity with 128-dimensional Node2Vec embeddings from the leader-worker collaboration graph.
 
