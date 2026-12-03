@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "jlwr-core"
+version = "0.3.0"
+description = "Joint Leader-Worker Recommender for power grid work plans"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = ["numpy>=1.26,<3", "torch>=2.8,<3"]
+
+[project.optional-dependencies]
+gbg = ["lightgbm>=4,<5"]
+yaml = ["PyYAML>=6,<7"]
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["jlwr*"]
